@@ -1,0 +1,6 @@
+.claude/
+.agents/
+.openbot/
+out/
+node_modules/
+*.tar.gz
